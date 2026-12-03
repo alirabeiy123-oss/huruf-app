@@ -1,0 +1,8 @@
+{
+  "appId": "com.huruf.ahmadmohamed",
+  "appName": "حروف أحمد ومحمد",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
